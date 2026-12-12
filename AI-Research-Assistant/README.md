@@ -82,7 +82,6 @@ AI chat interface
 Source citations
 End-to-end integration testing
 
-Objective
 
 To build a reliable, locally powered AI research assistant that simplifies academic research through intelligent document retrieval, semantic search, and Generative AI.
 
