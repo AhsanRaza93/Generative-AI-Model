@@ -1,4 +1,4 @@
-AI Research Assistant
+### AI Research Assistant
 
 An AI-powered Research Assistant built using Retrieval-Augmented Generation (RAG) to process research papers, perform semantic search, and generate context-aware answers using locally running Large Language Models (LLMs).
 
